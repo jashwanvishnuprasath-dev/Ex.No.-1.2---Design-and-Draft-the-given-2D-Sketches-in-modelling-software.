@@ -35,7 +35,8 @@
  ## SKETCH
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
- ## OUTPUT
+ ## OUTPUT<img width="1132" height="760" alt="image" src="https://github.com/user-attachments/assets/59d9f28e-ecad-4b61-b66d-63750936ae82" />
+
  
  
  ## RESULT
